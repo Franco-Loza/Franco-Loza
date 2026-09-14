@@ -69,17 +69,6 @@
 
 ---
 
-### ⭐ Proyectos Destacados
-
-- 🚗 **[MotorHub](https://github.com/Franco-Loza/motorhub-concesionaria)**: Plataforma SaaS y ERP integral para concesionarias multirrubro con cotizaciones financieras en vivo, punto de venta (POS), sincronización multicanal con **Mercado Libre API (OAuth 2.0)** y auditoría forense. *(Next.js 16, React 19, TypeScript, PostgreSQL, Prisma)*.  
-  👉 [Ver Demo en vivo](https://motorhub-concesionaria.vercel.app/)
-
-- 🏨 **[Sistema de Gestión Hotelera](https://github.com/Franco-Loza)**: Arquitectura en capas para control de disponibilidad de habitaciones y reservas en tiempo real con control de accesos RBAC. *(Java, Spring Boot, PostgreSQL, JPA/Hibernate)*.
-
-- 🐄 **[IoT Estación de Pesaje de Ganado](https://github.com/Franco-Loza/iot-estacion-pesaje-ganado)**: Sistema embebido para captura y procesamiento de telemetría de pesaje. *(C++)*.
-
----
-
 ### 📚 Formación Académica
 - 🏛️ **Universidad Tecnológica Nacional (UTN FR Santa Fe)**:
   - *Analista Universitario de Sistemas* (Graduado)
